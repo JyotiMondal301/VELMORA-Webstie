@@ -1,0 +1,6 @@
+{
+  "name": "VELMORA INTERACTIVE",
+  "description": "Independent dark fantasy video game development studio crafting atmospheric worlds and deeply responsive gameplay. We Make Dreams, People Call It Game.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
