@@ -12,18 +12,16 @@
   --velmora-text-secondary: #9CA3AF;
 }
 
-@layer base {
-  html {
-    background-color: var(--velmora-bg-canvas);
-    color: var(--velmora-text-primary);
-    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
-    scroll-behavior: smooth;
-  }
+html {
+  background-color: var(--velmora-bg-canvas);
+  color: var(--velmora-text-primary);
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  scroll-behavior: smooth;
+}
 
-  body {
-    overflow-x: hidden;
-    background-color: var(--velmora-bg-canvas);
-  }
+body {
+  overflow-x: hidden;
+  background-color: var(--velmora-bg-canvas);
 }
 
 .font-display {
