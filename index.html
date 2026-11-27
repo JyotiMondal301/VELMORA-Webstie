@@ -4,9 +4,10 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VELMORA INTERACTIVE</title>
+    <meta name="author" content="Jyoti Mondal" />
     <meta
       name="description"
-      content="VELMORA INTERACTIVE is an independent video game development studio dedicated to crafting dark, atmospheric worlds, unforgettable narratives, and deeply responsive gameplay."
+      content="VELMORA INTERACTIVE is an independent video game development studio founded by CEO & Founder Jyoti Mondal, dedicated to crafting dark, atmospheric worlds, unforgettable narratives, and deeply responsive gameplay."
     />
 
     <!-- Open Graph / Twitter -->
@@ -18,23 +19,62 @@
     />
     <meta
       property="og:description"
-      content="Independent game studio forging dark, atmospheric worlds and deeply responsive gameplay."
+      content="Independent game studio founded by Jyoti Mondal, forging dark, atmospheric worlds and deeply responsive gameplay."
     />
     <meta property="og:image" content="https://velmorainteractive.vercel.app/preview.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@velmoragames" />
     <meta name="twitter:image" content="https://velmorainteractive.vercel.app/preview.jpg" />
 
     <!-- Square Favicon (place file at public/favicon.png) -->
     <link rel="icon" type="image/png" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/favicon.png" />
 
-    <!-- Site Name Structured Data -->
+    <!-- Structured Data: WebSite, Organization & Founder -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "VELMORA INTERACTIVE",
-        "url": "https://velmorainteractive.vercel.app/"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://velmorainteractive.vercel.app/#website",
+            "name": "VELMORA INTERACTIVE",
+            "url": "https://velmorainteractive.vercel.app/",
+            "publisher": {
+              "@id": "https://velmorainteractive.vercel.app/#organization"
+            }
+          },
+          {
+            "@type": "Organization",
+            "@id": "https://velmorainteractive.vercel.app/#organization",
+            "name": "VELMORA INTERACTIVE",
+            "url": "https://velmorainteractive.vercel.app/",
+            "logo": "https://velmorainteractive.vercel.app/favicon.png",
+            "email": "velmora.interactive@gmail.com",
+            "founder": {
+              "@id": "https://velmorainteractive.vercel.app/#founder"
+            },
+            "sameAs": [
+              "https://www.facebook.com/velmora.officials",
+              "https://www.instagram.com/velmora.interactive/",
+              "https://x.com/velmoragames"
+            ]
+          },
+          {
+            "@type": "Person",
+            "@id": "https://velmorainteractive.vercel.app/#founder",
+            "name": "Jyoti Mondal",
+            "jobTitle": "CEO & Founder",
+            "worksFor": {
+              "@id": "https://velmorainteractive.vercel.app/#organization"
+            },
+            "url": "https://velmorainteractive.vercel.app/",
+            "sameAs": [
+              "https://www.facebook.com/jvstn.here",
+              "https://www.instagram.com/jvstn_heree/"
+            ]
+          }
+        ]
       }
     </script>
 
@@ -50,6 +90,26 @@
     class="bg-[#07080A] text-[#F4F4F5] antialiased selection:bg-[#B91C1C]/35 selection:text-[#F4F4F5]"
   >
     <div id="root"></div>
+    <noscript>
+      <main>
+        <h1>VELMORA INTERACTIVE</h1>
+        <p>
+          VELMORA INTERACTIVE is an independent video game development studio based in Pirojpur,
+          Bangladesh, founded by Jyoti Mondal (CEO &amp; Founder).
+        </p>
+        <h2>Official Studio Channels</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/velmora.officials">VELMORA INTERACTIVE on Facebook</a></li>
+          <li><a href="https://www.instagram.com/velmora.interactive/">VELMORA INTERACTIVE on Instagram</a></li>
+          <li><a href="https://x.com/velmoragames">VELMORA INTERACTIVE on X</a></li>
+        </ul>
+        <h2>Founder &amp; CEO — Jyoti Mondal</h2>
+        <ul>
+          <li><a href="https://www.facebook.com/jvstn.here">Jyoti Mondal on Facebook</a></li>
+          <li><a href="https://www.instagram.com/jvstn_heree/">Jyoti Mondal on Instagram</a></li>
+        </ul>
+      </main>
+    </noscript>
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>
