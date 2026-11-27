@@ -4,12 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>VELMORA INTERACTIVE</title>
-    <meta property="og:image" content="https://velmorainteractive.vercel.app/preview.jpg" />
-<meta name="twitter:image" content="https://velmorainteractive.vercel.app/preview.jpg" />
     <meta
       name="description"
       content="VELMORA INTERACTIVE is an independent video game development studio dedicated to crafting dark, atmospheric worlds, unforgettable narratives, and deeply responsive gameplay."
     />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="VELMORA INTERACTIVE" />
     <meta
       property="og:title"
       content="VELMORA INTERACTIVE — We Make Dreams, People Call It Game."
@@ -18,13 +20,25 @@
       property="og:description"
       content="Independent game studio forging dark, atmospheric worlds and deeply responsive gameplay."
     />
-    <meta property="og:type" content="website" />
+    <meta property="og:image" content="https://velmorainteractive.vercel.app/preview.jpg" />
     <meta name="twitter:card" content="summary_large_image" />
-    <link
-      rel="icon"
-      type="image/png"
-      href="/assets/aistudio/velmora-logo-v2.png"
-    />
+    <meta name="twitter:image" content="https://velmorainteractive.vercel.app/preview.jpg" />
+
+    <!-- Square Favicon (place file at public/favicon.png) -->
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+
+    <!-- Site Name Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        "name": "VELMORA INTERACTIVE",
+        "url": "https://velmorainteractive.vercel.app/"
+      }
+    </script>
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
