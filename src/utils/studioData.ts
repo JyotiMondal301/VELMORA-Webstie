@@ -8,14 +8,14 @@
 
 export const STUDIO_ASSETS = {
   logo: '/assets/aistudio/logo_0beea109.png',
-  heroBg: '/assets/aistudio/hero-bg_b0bdefe8.jpg',
+  heroBg: '/assets/aistudio/Underground%20Carrom_theme.jpeg',
   founderPhoto: '/assets/aistudio/founder_604273fe.jpg',
 } as const;
 
 export const STUDIO_INFO = {
   name: 'VELMORA INTERACTIVE',
   tagline: 'We Make Dreams, People Call It Game.',
-  statusLabel: 'In Pre-Production · Curse of the Fifth',
+  statusLabel: 'In Development · Underground Carrom',
   // Replace email address below with your active studio inbox
   contactEmail: 'velmora.interactive@gmail.com',
   pressNote: 'For publishing, press inquiries, and creative partnerships.',
@@ -40,16 +40,16 @@ export interface CraftPillar {
   indexLabel: string;
   title: string;
   description: string;
-  iconKey: 'engine' | 'combat' | 'curse';
+  iconKey: 'engine' | 'combat' | 'carrom';
 }
 
 export const CRAFT_PILLARS: readonly CraftPillar[] = [
   {
-    id: 'proprietary-engine',
+    id: 'vantyx-engine',
     indexLabel: '01',
-    title: 'PROPRIETARY ENGINE TECH',
+    title: 'VANTYX ENGINE',
     description:
-      'Built from the ground up on our custom high-performance engine—delivering photorealistic lighting, massive AI hordes, and zero-compromise scale.',
+      'Built from the ground up and now ready for full game production—Vantyx Engine delivers photorealistic lighting, tactile physics, and zero-compromise performance.',
     iconKey: 'engine',
   },
   {
@@ -57,16 +57,16 @@ export const CRAFT_PILLARS: readonly CraftPillar[] = [
     indexLabel: '02',
     title: 'VISCERAL COMBAT & WORLD-BUILDING',
     description:
-      "Deep, atmospheric dark fantasy paired with brutal, responsive mechanics engineered to rival the industry's biggest blockbusters.",
+      "Deep, atmospheric worlds paired with brutal, responsive mechanics engineered to rival the industry's biggest blockbusters.",
     iconKey: 'combat',
   },
   {
-    id: 'curse-of-the-fifth',
+    id: 'underground-carrom',
     indexLabel: '03',
-    title: 'CURSE OF THE FIFTH',
+    title: 'UNDERGROUND CARROM',
     description:
-      'Our flagship dark-fantasy survival action IP—currently in active pre-production. Five gods, a cursed valley, and one key to break the tether.',
-    iconKey: 'curse',
+      'Our debut title built on Vantyx Engine—bringing gritty, atmospheric precision, authentic board physics, and raw underground tension to the classic table game.',
+    iconKey: 'carrom',
   },
 ];
 
@@ -74,7 +74,7 @@ export const FOUNDER_CREDIT = {
   name: 'Jyoti Mondal',
   role: 'CEO & Founder, VELMORA INTERACTIVE',
   quote:
-    'We founded Velmora Interactive to redefine the standard of interactive entertainment. Powered by our proprietary engine, we are building uncompromising, deeply atmospheric worlds designed to rival the greatest blockbusters in gaming history.',
+    'We founded Velmora Interactive to redefine the standard of interactive entertainment. Powered by Vantyx Engine, we are building uncompromising, deeply atmospheric worlds designed to rival the greatest blockbusters in gaming history.',
   // Replace URLs below with Jyoti Mondal's personal Instagram and Facebook profiles
   socials: [
     { id: 'instagram' as const, label: 'Instagram', href: 'https://www.instagram.com/jvstn_heree/' },
