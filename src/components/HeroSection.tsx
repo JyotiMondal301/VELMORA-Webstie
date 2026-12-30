@@ -16,7 +16,7 @@ export function HeroSection() {
           <img
             id="hero-bg"
             src={STUDIO_ASSETS.heroBg}
-            alt="Mist-shrouded dark fantasy Japanese temple illuminated by crimson lanterns and mystic purple moonlight"
+            alt="Powder-dusted wooden carrom board illuminated by a hanging green industrial lamp inside a dimly lit concrete room"
             referrerPolicy="no-referrer"
             onError={() => setHeroError(true)}
             className="hero-bg-motion h-full w-full object-cover object-center"
@@ -34,7 +34,7 @@ export function HeroSection() {
 
       {/* Hero Foreground Content */}
       <div className="relative z-20 mx-auto flex max-w-[1040px] flex-col items-center px-6 py-20 text-center">
-        {/* Clean Unboxed Pre-Production Kicker */}
+        {/* Clean Unboxed Debut Title Kicker */}
         <p className="mb-6 flex items-center gap-3 text-xs font-semibold tracking-[0.26em] uppercase text-[#F4F4F5] sm:text-[13px]">
           <span
             aria-hidden="true"
