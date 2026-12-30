@@ -30,8 +30,8 @@ export function CraftingSection() {
               />
 
               <p className="text-sm leading-relaxed text-[#9CA3AF] sm:text-base sm:leading-7">
-                Every discipline inside VELMORA INTERACTIVE serves one mandate: pairing bespoke
-                rendering technology with atmospheric combat design to bring our debut universe to
+                Every discipline inside VELMORA INTERACTIVE serves one mandate: pairing Vantyx
+                Engine with grounded atmosphere and responsive mechanics to bring our debut title to
                 life.
               </p>
             </RevealBlock>
@@ -69,13 +69,13 @@ export function CraftingSection() {
                         {pillar.description}
                       </p>
 
-                      {pillar.id === 'curse-of-the-fifth' && (
+                      {pillar.id === 'underground-carrom' && (
                         <p className="mt-4 text-xs font-medium tracking-[0.16em] uppercase text-[#E4E4E7]">
-                          Dark-Fantasy Survival Action
+                          Built on Vantyx Engine
                           <span aria-hidden="true" className="mx-2 text-[#DC2626]">
                             ·
                           </span>
-                          Active Pre-Production
+                          Debut Title
                         </p>
                       )}
                     </div>
